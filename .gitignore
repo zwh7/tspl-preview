@@ -1,0 +1,13 @@
+# Rust 构建产物
+/target/
+
+# 本地工具数据
+/.workbuddy/
+
+# 编辑器 / 系统文件
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

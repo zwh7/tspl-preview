@@ -1,0 +1,16 @@
+[package]
+name = "tspl-preview"
+version = "0.1.0"
+edition = "2021"
+description = "TSPL 标签模板实时预览工具（Rust + egui 桌面端）"
+license = "MIT"
+
+[dependencies]
+eframe = "0.38"
+egui = "0.38"
+rfd = "0.18"
+image = { version = "0.25", default-features = false, features = ["bmp", "png"] }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
